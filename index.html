@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Традиционное корейское кимчи - рецепт и история</title>
+    <style>
+        :root {
+            --primary-color: #af0a0a;
+            --secondary-color: #207c04;
+            --accent-color: #FFD700;
+            --light-color: #FFF5EE;
+            --dark-color: #2F4F4F;
+            --text-color: #333;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--light-color);
+            padding: 20px;
+        }
+        
+        header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        h2 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 0.5rem;
+            margin: 1.5rem 0 1rem;
+        }
+        
+        h3 {
+            color: var(--dark-color);
+            margin: 1rem 0 0.5rem;
+        }
+        
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        section {
+            background-color: white;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        
+        article {
+            margin-bottom: 2rem;
+        }
+        
+        figure {
+            margin: 1.5rem 0;
+            text-align: center;
+        }
+        
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        
+        figcaption {
+            font-style: italic;
+            margin-top: 0.5rem;
+            color: var(--dark-color);
+        }
+        
+        ul, ol {
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        li {
+            margin-bottom: 0.5rem;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+        }
+        
+        th, td {
+            border: 1px solid #ddd;
+            padding: 0.75rem;
+            text-align: left;
+        }
+        
+        th {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        
+        blockquote {
+            background-color: #f9f9f9;
+            border-left: 5px solid var(--accent-color);
+            padding: 1rem;
+            margin: 1.5rem 0;
+            font-style: italic;
+        }
+        
+        aside {
+            background-color: #f0f8ff;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 1.5rem 0;
+            border-left: 4px solid var(--secondary-color);
+        }
+        
+        .ingredients-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+        
+        .ingredient-card {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 1rem;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        .time-info {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin: 1.5rem 0;
+        }
+        
+        .time-item {
+            text-align: center;
+            padding: 1rem;
+            background-color: #f9f9f9;
+            border-radius: 8px;
+            flex: 1;
+            margin: 0.5rem;
+            min-width: 150px;
+        }
+        
+        .time-value {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+        
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            nav li {
+                margin: 0.5rem 0;
+            }
+            
+            .time-info {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Традиционное корейское кимчи</h1>
+        <p>Острое ферментированное блюдо - символ корейской кухни</p>
+    </header> 
+    <main>
+        <section id="intro">
+            <h2>Что такое кимчи?</h2>
+            <article>
+                <p><strong>Кимчи</strong> — это традиционное корейское блюдо, состоящее из ферментированных овощей с разнообразными приправами. Чаще всего его готовят из пекинской капусты с добавлением кочуджана (острой пасты из перца), чеснока, имбиря и других ингредиентов.</p>
+                
+                <figure>
+                    <img src="https://korfood.ru/upload/iblock/4a0/z5d19idqctzxu3d266pt09vn4bfrrbqi/gotovim_kimchi_po_koreyski.jpg" alt="Традиционное корейское кимчи в миске и ингридиенты для приготовления">
+                    <figcaption>Традиционное корейское кимчи - острое и пикантное блюдо</figcaption>
+                </figure>
+                
+                <p>Кимчи является неотъемлемой частью корейской кухни и подается как гарнир практически к каждому приему пищи. Его уникальный вкус и польза для здоровья сделали его популярным во всем мире.</p>
+            </article>
+        </section>
+        
+        <section id="history">
+            <h2>История кимчи</h2>
+            <article>
+                <p>История кимчи насчитывает более 2000 лет. Первоначально это было просто соление овощей в рассоле для сохранения их на зиму. С течением времени рецепт эволюционировал, и в него стали добавлять различные специи.</p>
+                
+                <p>Переломным моментом стало появление перца чили в Корее в XVII веке, который был завезен португальскими торговцами. Именно тогда кимчи приобрело свой характерный красный цвет и остроту.</p>
+                
+            </article>
+        </section>
+        
+        <section id="ingredients">
+            <h2>Ингредиенты для традиционного кимчи</h2>
+            
+            <div class="time-info">
+                <div class="time-item">
+                    <div class="time-value">2-4 часа</div>
+                    <div>Подготовка</div>
+                </div>
+                <div class="time-item">
+                    <div class="time-value">1-5 дней</div>
+                    <div>Ферментация</div>
+                </div>
+                <div class="time-item">
+                    <div class="time-value">6-8 порций</div>
+                    <div>Выход</div>
+                </div>
+            </div>
+            
+            <h3>Основные ингредиенты:</h3>
+            <div class="ingredients-grid">
+                <div class="ingredient-card">
+                    <h4>Овощи</h4>
+                    <ul>
+                        <li>1 большой кочан пекинской капусты (около 2 кг)</li>
+                        <li>1 большая редька (дайкон)</li>
+                        <li>5-6 зеленых луковиц</li>
+                        <li>1 морковь</li>
+                    </ul>
+                </div>
+                
+                <div class="ingredient-card">
+                    <h4>Для пасты кимчи</h4>
+                    <ul>
+                        <li>1 чашка кочуджана (корейской острой пасты)</li>
+                        <li>½ чашки рыбного соуса</li>
+                        <li>¼ чашки измельченного чеснока</li>
+                        <li>2 ст. ложки измельченного имбиря</li>
+                        <li>1 ст. ложка сахара</li>
+                    </ul>
+                </div>
+                
+                <div class="ingredient-card">
+                    <h4>Дополнительно</h4>
+                    <ul>
+                        <li>½ чашки соли для засолки капусты</li>
+                        <li>Вода</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <aside>
+                <h4>Совет:</h4>
+                <p>Если вы не можете найти кочуджан, можно приготовить альтернативную пасту из ½ чашки порошка корейского перца (гочучару), ¼ чашки рисовой муки, смешанной с 1 чашкой воды и проваренной до загустения.</p>
+            </aside>
+        </section>
+        
+        <section id="preparation">
+            <h2>Приготовление кимчи</h2>
+            
+            <article>
+                <h3>Шаг 1: Подготовка капусты</h3>
+                <ol>
+                    <li>Разрежьте капусту вдоль на четвертинки, оставив кочан соединенным у основания.</li>
+                    <li>Посыпьте солью между листьями, особенно у толстых частей.</li>
+                    <li>Оставьте капусту на 2-4 часа, переворачивая каждые 30 минут для равномерной засолки.</li>
+                    <li>Промойте капусту под холодной водой несколько раз, чтобы удалить излишки соли.</li>
+                    <li>Дайте стечь воде в течение 30 минут.</li>
+                </ol>
+                
+                <figure>
+                    <img src="https://www.wikihow.com/images_en/thumb/6/6a/Make-Kimchi-Step-2-Version-5.jpg/550px-nowatermark-Make-Kimchi-Step-2-Version-5.jpg" alt="Подготовка капусты для кимчи">
+                    <figcaption>Правильная подготовка капусты - ключ к успешному кимчи</figcaption>
+                </figure>
+            </article>
+            
+            <article>
+                <h3>Шаг 2: Приготовление пасты для кимчи</h3>
+                <ol>
+                    <li>В большой миске смешайте кочуджан, рыбный соус, чеснок, имбирь и сахар.</li>
+                    <li>Натрите редьку и морковь на крупной терке.</li>
+                    <li>Нарежьте зеленый лук на кусочки длиной 2-3 см.</li>
+                    <li>Добавьте овощи в пасту и тщательно перемешайте.</li>
+                </ol>
+            </article>
+            
+            <article>
+                <h3>Шаг 3: Сборка и ферментация</h3>
+                <ol>
+                    <li>Наденьте перчатки и нанесите пасту на каждый лист капусты, особенно на толстые части.</li>
+                    <li>Плотно сверните капусту и уложите в герметичный контейнер, прижимая чтобы удалить воздух.</li>
+                    <li>Оставьте контейнер при комнатной температуре на 1-2 дня для начала ферментации.</li>
+                    <li>Перенесите в холодильник для дальнейшей ферментации на 1-5 дней перед употреблением.</li>
+                </ol>
+                
+                <aside>
+                    <h4>Важно!</h4>
+                    <p>Не заполняйте контейнер полностью, оставьте около 2-3 см свободного пространства, так как в процессе ферментации образуются газы.</p>
+                </aside>
+            </article>
+        </section>
+        
+        <section id="varieties">
+            <h2>Разновидности кимчи</h2>
+            
+            <article>
+                <p>Существует множество региональных и сезонных вариаций кимчи. Вот некоторые из самых популярных:</p>
+                
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Вид кимчи</th>
+                            <th>Основные ингредиенты</th>
+                            <th>Особенности</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Пэк-кимчи (백김치)</td>
+                            <td>Пекинская капуста, без острого перца</td>
+                            <td>Белый цвет, менее острое, освежающее</td>
+                        </tr>
+                        <tr>
+                            <td>Ккактуги (깍두기)</td>
+                            <td>Редька (дайкон), нарезанная кубиками</td>
+                            <td>Хрустящая текстура, популярно как гарнир</td>
+                        </tr>
+                        <tr>
+                            <td>Ои-собаги (오이소박이)</td>
+                            <td>Огурцы, фаршированные начинкой</td>
+                            <td>Летний вариант, быстрое приготовление</td>
+                        </tr>
+                        <tr>
+                            <td>Чонгак-кимчи (총각김치)</td>
+                            <td>Молодая редька с ботвой</td>
+                            <td>Осенний сезонный вариант, хрустящий</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </article>
+        </section>
+        
+        <section id="benefits">
+            <h2>Польза кимчи для здоровья</h2>
+            
+            <article>
+                <p>Кимчи не только вкусно, но и очень полезно благодаря процессу ферментации:</p>
+                
+                <ul>
+                    <li><strong>Пробиотики:</strong> Содержит полезные бактерии Lactobacillus, которые улучшают пищеварение и укрепляют иммунитет.</li>
+                    <li><strong>Витамины:</strong> Богато витаминами A, B1, B2 и C, а также кальцием и железом.</li>
+                    <li><strong>Антиоксиданты:</strong> Содержит антиоксиданты, которые помогают бороться со свободными радикалами.</li>
+                    <li><strong>Низкая калорийность:</strong> Отличный вариант для тех, кто следит за весом.</li>
+                </ul>
+                
+                <figure>
+                    <img src="https://www.sostra.ru/upload/iblock/d0e/kimchi.jpg" alt="Кимчи, готовое к употреблению">
+                    <figcaption>Кимчи - не только вкусно, но и полезно для здоровья</figcaption>
+                </figure>
+            </article>
+        </section>
+    </main>
+</body>
+</html>
